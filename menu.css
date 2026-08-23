@@ -1,0 +1,208 @@
+body{
+    background-color: #e6dac3;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+
+h1{
+    color: #2C1A1D;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.part-a{
+    width: 500px;
+    height: 500px;
+    /* background-color: #2C1A1D; */
+    position: absolute;
+    left: 150px;
+    top: 200px;
+}
+.img-aa{
+    width: 400px;
+    height: 330px;
+    object-fit: cover;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    border-radius: 10px;
+}
+
+.button-aa{
+    height: 50px;
+    width: 200px;
+    background-color: #2C1A1D;
+    color: #e6dac3;
+    position: absolute;
+    top: 450px;
+    left: 250px;
+    border-radius: 20px;
+     border: 2px solid #120c0d;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+     transform: translate(-50% , -50%);
+}
+
+.button-aa:hover{
+    transform: translate(-50%, -60%);
+    background-color: #644c50;
+     border: 2px solid rgb(89, 75, 61);
+     box-shadow: 0 10px 25px #362a2c;
+}
+
+.part-b{
+    width: 500px;
+    height: 500px;
+    /* background-color: #2C1A1D; */
+    position: absolute;
+    left: 800px;
+    top: 200px;
+}
+
+.img-ab{
+    width: 400px;
+    height: 330px;
+    object-fit: cover;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    border-radius: 10px;
+}
+
+.button-ab{
+    height: 50px;
+    width: 200px;
+    background-color: #2C1A1D;
+    color: #e6dac3;
+    position: absolute;
+    top: 450px;
+    left: 250px;
+    border-radius: 20px;
+     border: 2px solid #120c0d;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+     transform: translate(-50% , -50%);
+}
+
+.button-ab:hover{
+    transform: translate(-50%, -60%);
+    background-color: #644c50;
+    /* border-left: #644c50;
+    border-top: #644c50; */
+     border: 2px solid rgb(89, 75, 61);
+     box-shadow: 0 10px 25px #362a2c;
+    /* transform: translateY(-5px); */
+}
+
+.part-c{
+     width: 500px;
+    height: 500px;
+    /* background-color: #2C1A1D; */
+    position: absolute;
+    left: 150px;
+    top: 750px;
+}
+
+.img-ca{
+     width: 400px;
+    height: 330Px;
+    object-fit: cover;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    border-radius: 10px;
+}
+
+.button-ca{
+     height: 50px;
+    width: 200px;
+    background-color: #2C1A1D;
+    color: #e6dac3;
+    position: absolute;
+    top: 450px;
+    left: 250px;
+    border-radius: 20px;
+     border: 2px solid #120c0d;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+     transform: translate(-50% , -50%);
+}
+
+.button-ca:hover{
+    transform: translate(-50%, -60%);
+    background-color: #644c50;
+    /* border-left: #644c50;
+    border-top: #644c50; */
+     border: 2px solid rgb(89, 75, 61);
+     box-shadow: 0 10px 25px #362a2c;
+    /* transform: translateY(-5px); */
+}
+
+.part-d{
+    width: 500px;
+    height: 500px;
+    /* background-color: #2C1A1D; */
+    position: absolute;
+    left: 800px;
+    top: 750px;
+}
+
+.img-da{
+    width: 400px;
+    height: 330px;
+    object-fit: cover;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    border-radius: 10px;
+}
+
+.button-da{
+     height: 50px;
+    width: 200px;
+    background-color: #2C1A1D;
+    color: #e6dac3;
+    position: absolute;
+    top: 450px;
+    left: 250px;
+    border-radius: 20px;
+     border: 2px solid #120c0d;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+     transform: translate(-50% , -50%);
+}
+
+.button-da:hover{
+    transform: translate(-50%, -60%);
+    background-color: #644c50;
+     border: 2px solid rgb(89, 75, 61);
+     box-shadow: 0 10px 25px #362a2c;
+}
+
+.return{
+    width: 150px;
+    height: 50px;
+    background-color: #2C1A1D;
+    color: #e6dac3;
+    border-radius: 30px;
+    position: absolute;
+    top: 50px;
+    left: 90px;
+     transition: transform 0.3s ease, background-color 0.3s ease;
+     transform: translate(-50% , -50%);
+
+}
+
+.return:hover{
+        transform: translate(-50%, -60%);
+    background-color: #644c50;
+     border: 2px solid rgb(89, 75, 61);
+     box-shadow: 0 10px 25px #362a2c;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    flex-direction: column;
+  }
+}

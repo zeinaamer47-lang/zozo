@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf8f5;
+            color: #222;
+        }
+
+        /* =========================
+           MAIN SECTION
+        ========================= */
+
+        .contact-section {
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px;
+        }
+
+        /* =========================
+           CONTACT BOX
+        ========================= */
+
+        .contact-box {
+            width: 900px;
+            max-width: 100%;
+
+            background: #f8eee2;
+
+            border: 1px solid #decbb5;
+            border-radius: 10px;
+
+            padding: 38px 50px 32px;
+
+            text-align: center;
+
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+
+        /* =========================
+           TITLE
+        ========================= */
+
+        .contact-box h1 {
+            font-family: Georgia, serif;
+
+            font-size: 42px;
+
+            margin-bottom: 12px;
+        }
+
+        /* =========================
+           DIVIDER
+        ========================= */
+
+        .divider {
+            width: 380px;
+            max-width: 80%;
+
+            height: 1px;
+
+            background: #d6c1a9;
+
+            margin: 0 auto 25px;
+
+            position: relative;
+        }
+
+        .divider span {
+            width: 7px;
+            height: 7px;
+
+            background: #cbb293;
+
+            border-radius: 50%;
+
+            position: absolute;
+
+            top: -3px;
+            left: 50%;
+
+            transform: translateX(-50%);
+        }
+
+        /* =========================
+           SUBTITLE
+        ========================= */
+
+        .subtitle {
+            font-size: 19px;
+
+            color: #555;
+
+            margin-bottom: 30px;
+        }
+
+        /* =========================
+           CONTACT ICONS
+        ========================= */
+
+        .contact-icons {
+            width: 680px;
+            max-width: 100%;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            column-gap: 35px;
+            row-gap: 30px;
+        }
+
+        .contact-item {
+            text-decoration: none;
+
+            color: #222;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            gap: 7px;
+
+            transition: 0.25s;
+        }
+
+        .contact-item i {
+            font-size: 23px;
+
+            line-height: 1;
+
+            transition: 0.25s;
+        }
+
+        .contact-item span {
+            font-size: 13px;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .contact-item:hover i {
+            color: #a77d55;
+
+            transform: scale(1.15);
+        }
+
+        .contact-item:hover span {
+            color: #a77d55;
+        }
+
+        /* =========================
+           SECOND DIVIDER
+        ========================= */
+
+        .second-divider {
+            margin-top: 30px;
+            margin-bottom: 22px;
+        }
+
+        /* =========================
+           RATING
+        ========================= */
+
+        .rating-section h2 {
+            font-size: 21px;
+
+            margin-bottom: 7px;
+        }
+
+        .rating-section p {
+            font-size: 14px;
+
+            color: #666;
+
+            margin-bottom: 14px;
+        }
+
+        /* =========================
+           STARS
+        ========================= */
+
+        .stars {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 8px;
+
+            margin-bottom: 8px;
+        }
+
+        .stars i {
+            font-size: 27px;
+
+            color: #c99532;
+
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+        .stars i:hover {
+            transform: scale(1.2);
+        }
+
+        /* رسالة التقييم */
+
+        #rating-message {
+            min-height: 20px;
+
+            font-size: 14px;
+
+            color: #777;
+
+            margin-bottom: 15px;
+        }
+
+        /* =========================
+           FEEDBACK
+        ========================= */
+
+        textarea {
+            display: block;
+
+            width: 500px;
+            max-width: 100%;
+
+            height: 90px;
+
+            margin: 0 auto 13px;
+
+            padding: 13px 15px;
+
+            border: 1px solid #d9c5ad;
+
+            border-radius: 8px;
+
+            background: #fffaf5;
+
+            font-family: Arial, sans-serif;
+
+            font-size: 13px;
+
+            resize: none;
+
+            outline: none;
+        }
+
+        textarea:focus {
+            border-color: #a77d55;
+        }
+
+        /* =========================
+           SUBMIT
+        ========================= */
+
+        .submit-btn {
+            display: block;
+
+            margin: auto;
+
+            padding: 9px 45px;
+
+            border: none;
+
+            border-radius: 5px;
+
+            background: #222;
+
+            color: white;
+
+            font-size: 13px;
+
+            cursor: pointer;
+
+            transition: 0.25s;
+        }
+
+        .submit-btn:hover {
+            background: #a77d55;
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .contact-section {
+                padding: 15px;
+            }
+
+            .contact-box {
+                padding: 30px 18px;
+            }
+
+            .contact-box h1 {
+                font-size: 34px;
+            }
+
+            .contact-icons {
+                grid-template-columns: repeat(2, 1fr);
+
+                gap: 25px 10px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<section class="contact-section">
+
+
+    <div class="contact-box">
+
+
+        <h1>Contact Us</h1>
+
+
+        <div class="divider">
+            <span></span>
+        </div>
+
+
+        <p class="subtitle">
+            Get in Touch With Us
+        </p>
+
+
+        <!-- =========================
+             CONTACT LINKS
+        ========================= -->
+
+        <div class="contact-icons">
+
+
+            <!-- WhatsApp -->
+
+            <a href="https://wa.me/201070056635"
+               target="_blank"
+               class="contact-item">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <span>WhatsApp</span>
+
+            </a>
+
+
+            <!-- Instagram -->
+
+            <a href="https://www.instagram.com/zeinaamer2026?igsi=ZXZldW1mMGRkcGFq"
+               target="_blank"
+               class="contact-item">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                <span>Instagram</span>
+
+            </a>
+
+
+            <!-- Facebook -->
+
+            <a href="https://www.facebook.com/share/18Pc8UdkJE/"
+               target="_blank"
+               class="contact-item">
+
+                <i class="fa-brands fa-facebook-f"></i>
+
+                <span>Facebook</span>
+
+            </a>
+
+
+            <!-- LinkedIn -->
+
+            <a href="https://www.linkedin.com/in/zeina-amer-7a509942b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+               target="_blank"
+               class="contact-item">
+
+                <i class="fa-brands fa-linkedin"></i>
+
+                <span>LinkedIn</span>
+
+            </a>
+
+
+            <!-- Email -->
+
+            <a href="zeinaamer47@gmail.com"
+               class="contact-item">
+
+                <i class="fa-regular fa-envelope"></i>
+
+                <span>Email</span>
+
+            </a>
+
+
+            <!-- Location -->
+
+            <a href="https://maps.app.goo.gl/9tH8VBZiyh1vf19TA?g_st=aw"
+               target="_blank"
+               class="contact-item">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <span>Location</span>
+
+            </a>
+
+
+            <!-- Phone -->
+
+            <a href="tel:+201070056635"
+               class="contact-item">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>Phone</span>
+
+            </a>
+
+
+            <!-- Website -->
+
+            <!-- <a href="index.html"></a> -->
+             <a href="index.html"></a>
+               target="_blank"
+               class="contact-item">
+
+                <i class="fa-solid fa-globe"></i>
+
+                <span>Website</span>
+
+            </a>
+
+
+        </div>
+
+
+        <!-- =========================
+             DIVIDER
+        ========================= -->
+
+        <div class="divider second-divider">
+            <span></span>
+        </div>
+
+
+        <!-- =========================
+             RATING
+        ========================= -->
+
+        <div class="rating-section">
+
+
+            <h2>
+                Rate Our Website
+            </h2>
+
+
+            <p>
+                How was your experience?
+            </p>
+
+
+            <!-- STARS -->
+
+            <div class="stars">
+
+                <i class="fa-regular fa-star"
+                   data-rating="1"></i>
+
+                <i class="fa-regular fa-star"
+                   data-rating="2"></i>
+
+                <i class="fa-regular fa-star"
+                   data-rating="3"></i>
+
+                <i class="fa-regular fa-star"
+                   data-rating="4"></i>
+
+                <i class="fa-regular fa-star"
+                   data-rating="5"></i>
+
+            </div>
+
+
+            <p id="rating-message">
+                Choose your rating
+            </p>
+
+
+            <!-- FEEDBACK -->
+
+            <textarea
+                id="feedback"
+                placeholder="Write your feedback..."></textarea>
+
+
+            <!-- SUBMIT -->
+
+            <button
+                type="button"
+                id="submitButton"
+                class="submit-btn">
+
+                Submit
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==================================================
+     JAVASCRIPT
+================================================== -->
+
+<script>
+
+    /* =========================
+       GET ELEMENTS
+    ========================= */
+
+    const stars = document.querySelectorAll(".stars i");
+
+    const ratingMessage =
+        document.getElementById("rating-message");
+
+    const feedback =
+        document.getElementById("feedback");
+
+    const submitButton =
+        document.getElementById("submitButton");
+
+
+    /* =========================
+       STAR RATING
+    ========================= */
+
+    stars.forEach(function(star) {
+
+        star.addEventListener("click", function() {
+
+            const rating =
+                Number(this.getAttribute("data-rating"));
+
+
+            /* Fill stars */
+
+            stars.forEach(function(currentStar) {
+
+                const currentRating =
+                    Number(currentStar.getAttribute("data-rating"));
+
+
+                if (currentRating <= rating) {
+
+                    currentStar.classList.remove("fa-regular");
+
+                    currentStar.classList.add("fa-solid");
+
+                }
+
+                else {
+
+                    currentStar.classList.remove("fa-solid");
+
+                    currentStar.classList.add("fa-regular");
+
+                }
+
+            });
+
+
+            /* Rating text */
+
+            ratingMessage.textContent =
+                "You rated our website " +
+                rating +
+                " out of 5";
+
+        });
+
+    });
+
+
+    /* =========================
+       SUBMIT BUTTON
+    ========================= */
+
+    submitButton.addEventListener("click", function() {
+
+        /* Clear feedback */
+
+        feedback.value = "";
+
+
+        /* Reset placeholder */
+
+        feedback.placeholder =
+            "Thank you for your feedback!";
+
+
+        /* Return placeholder */
+
+        setTimeout(function() {
+
+            feedback.placeholder =
+                "Write your feedback...";
+
+        }, 2000);
+
+
+    });
+
+
+</script>
+
+
+</body>
+
+</html>

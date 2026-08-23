@@ -1,0 +1,395 @@
+/* ==============================
+   RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   BODY
+================================ */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #faf8f5;
+
+    color: #222;
+}
+
+
+/* ==============================
+   CONTACT SECTION
+================================ */
+
+.contact-section {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+
+/* ==============================
+   MAIN BOX
+================================ */
+
+.contact-box {
+    width: 900px;
+    max-width: 100%;
+
+    background: #f8eee2;
+
+    border: 1px solid #decbb5;
+
+    border-radius: 10px;
+
+    padding: 38px 50px 32px;
+
+    text-align: center;
+
+    box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==============================
+   TITLE
+================================ */
+
+.contact-box h1 {
+    font-family: Georgia, serif;
+
+    font-size: 42px;
+
+    color: #171717;
+
+    margin-bottom: 12px;
+}
+
+
+/* ==============================
+   DIVIDER
+================================ */
+
+.divider {
+    width: 380px;
+    max-width: 80%;
+
+    height: 1px;
+
+    background: #d6c1a9;
+
+    margin: 0 auto 25px;
+
+    position: relative;
+}
+
+.divider span {
+    width: 7px;
+    height: 7px;
+
+    background: #cbb293;
+
+    border-radius: 50%;
+
+    position: absolute;
+
+    top: -3px;
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+/* ==============================
+   SUBTITLE
+================================ */
+
+.contact-box .subtitle {
+    font-size: 19px;
+
+    color: #555;
+
+    margin-bottom: 30px;
+
+    text-align: center;
+}
+
+
+/* ==============================
+   ICON GRID
+================================ */
+
+.contact-icons {
+    width: 680px;
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    column-gap: 35px;
+
+    row-gap: 30px;
+}
+
+
+/* ==============================
+   ICON ITEM
+================================ */
+
+.contact-item {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    text-decoration: none;
+
+    color: #222;
+
+    transition: 0.25s ease;
+}
+
+
+/* ICON */
+
+.contact-item i {
+    font-size: 23px;
+
+    line-height: 1;
+
+    color: #222;
+
+    transition: 0.25s ease;
+}
+
+
+/* LABEL */
+
+.contact-item span {
+    font-size: 13px;
+
+    line-height: 1.2;
+
+    color: #222;
+
+    transition: 0.25s ease;
+}
+
+
+/* ==============================
+   HOVER
+================================ */
+
+.contact-item:hover {
+    transform: translateY(-4px);
+}
+
+.contact-item:hover i {
+    color: #a77d55;
+
+    transform: scale(1.15);
+}
+
+.contact-item:hover span {
+    color: #a77d55;
+}
+
+
+/* ==============================
+   SECOND DIVIDER
+================================ */
+
+.second-divider {
+    margin-top: 30px;
+
+    margin-bottom: 22px;
+}
+
+
+/* ==============================
+   RATING
+================================ */
+
+.rating-section h2 {
+    font-size: 21px;
+
+    margin-bottom: 7px;
+}
+
+.rating-section p {
+    font-size: 14px;
+
+    color: #666;
+
+    margin-bottom: 14px;
+}
+
+
+/* ==============================
+   STARS
+================================ */
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.stars i {
+    font-size: 26px;
+    color: #c99532;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.stars i:hover {
+    transform: scale(1.2);
+}
+/* ==============================
+   FEEDBACK
+================================ */
+
+.rating-section textarea {
+    display: block;
+
+    width: 500px;
+    max-width: 100%;
+
+    height: 90px;
+
+    margin: 0 auto 13px;
+
+    padding: 13px 15px;
+
+    background: #fffaf5;
+
+    border: 1px solid #d9c5ad;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    resize: none;
+}
+
+.rating-section textarea:focus {
+    border-color: #a77d55;
+
+    box-shadow:
+        0 0 5px rgba(167, 125, 85, 0.15);
+}
+
+
+/* ==============================
+   SUBMIT BUTTON
+================================ */
+
+.submit-btn {
+    display: block;
+
+    margin: 0 auto;
+
+    padding: 9px 45px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #222;
+
+    color: white;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.submit-btn:hover {
+    background: #a77d55;
+
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   TABLET
+================================ */
+
+@media (max-width: 750px) {
+
+    .contact-box {
+        padding: 32px 25px;
+    }
+
+    .contact-icons {
+        width: 100%;
+
+        column-gap: 20px;
+    }
+}
+
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media (max-width: 500px) {
+
+    .contact-section {
+        padding: 15px;
+    }
+
+    .contact-box {
+        padding: 28px 18px;
+    }
+
+    .contact-box h1 {
+        font-size: 34px;
+    }
+
+    .contact-box .subtitle {
+        font-size: 17px;
+    }
+
+    .contact-icons {
+        grid-template-columns: repeat(2, 1fr);
+
+        column-gap: 10px;
+
+        row-gap: 25px;
+    }
+
+    .contact-item i {
+        font-size: 22px;
+    }
+
+    .contact-item span {
+        font-size: 13px;
+    }
+}
+
